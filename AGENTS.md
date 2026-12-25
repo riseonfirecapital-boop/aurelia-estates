@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Listings live in `src/lib/properties.ts`; search filters live in the URL of `/` and are applied by `filterProperties`. Why: one source for cards, search and the viewing form.
+- Viewing requests go through `requestViewing` (`src/lib/viewing.functions.ts`), which stores the row with the server-only admin client and then emails the project owner. Why: visitors have no database access.
